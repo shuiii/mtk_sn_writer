@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# PyInstaller / build artifacts
+build/
+dist/dumps/
+*.spec
+
+# Local backups & running binaries
+*.bak
+*.bak_*
+*.old_running*
+
+# Firmware dumps, captures, reverse-engineering scratch
+dumps/
+tmp_lk/
+tmp_pull/
+craft_study/
+rev/
+
+# IDE / OS
+.vscode/
+.idea/
+Thumbs.db
